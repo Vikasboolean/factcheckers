@@ -1,0 +1,8 @@
+{
+  "name": "fact-check-agent",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "powershell -ExecutionPolicy Bypass -File scripts/dev.ps1"
+  }
+}
